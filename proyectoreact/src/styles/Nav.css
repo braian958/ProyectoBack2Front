@@ -1,0 +1,36 @@
+#Nav-Var {
+    background-color: rgb(255, 255, 255);
+    min-height: 70px;
+    transition: all 0.50s ease;
+    z-index: 10;
+    box-shadow: 0px 1px 10px 0px rgb(255, 255, 255);
+}
+
+#Imgchevignon {
+    width: 140px; 
+}
+
+#Nav-Var .nav-link {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: "Georgia", serif;
+    font-size: 110%;
+    transition: all 0.50s ease;
+}
+
+#Nav-Var .nav-link:hover {
+    border-radius: 5px;
+    font-size: 120%;
+    color: rgb(0, 0, 0);
+}
+
+@media (max-width: 991px) {
+    #Nav-Var .nav-link {
+        padding: 8px 0;
+        font-size: 100%;
+    }
+
+    #Imgchevignon {
+        width: 100px;
+    }
+}
